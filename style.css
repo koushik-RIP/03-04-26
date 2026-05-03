@@ -1,0 +1,130 @@
+.parent {
+    width: 1000px;
+    height: 900px;
+    background-color: #da121c;
+    position: absolute;
+    
+
+
+}
+
+.child1 {
+    width: 100px;
+    height: 900px;
+    background-color: #dfbf0c;
+    position: absolute;
+    left: 100px;
+    z-index:  1;;
+
+
+}
+
+.child2 {
+    width: 200px;
+    height: 900px;
+    background-color: #1fd37f;
+    position: absolute;
+    left: 200px;
+    z-index: 3;
+
+
+}
+
+
+
+.child3 {
+    width: 400px;
+    height: 900px;
+    background-color: #2b1fd6;
+    position: absolute;
+    left: 400px;
+    z-index: 2;
+
+
+}
+
+.overflow{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    overflow: auto;
+
+}
+.float{
+    width: 500px;
+    height: 500px;
+    border:10px solid rgb(177, 93, 93)  ;
+    position: relative;
+    left: 40px;
+    top: 30px;
+}
+.float img{
+    float: inherit;
+    position: relative;
+    left: 40px;
+    top: 20px;
+}
+.spi{
+    position: relative;
+    left: 180px;
+}
+.dspl{
+    width: 90px;
+    height: 50px;
+    background-color: red;
+    color: blue;
+    display: inline-block;
+}
+
+
+.aline{
+    width: 800px;
+    height: 80px;
+    border: 10px solid tomato;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    color: #2b1fd6;
+
+}
+
+.center{
+    width: 600px;
+    height: 300px;
+    background-color: violet;
+    margin: auto;
+    position: relative;
+    top: 40px;
+    text-align: center;
+    align-items: center;
+    padding-top: 80px;
+}
+.c12 +p{
+  
+    background-color: #11afdf;
+}
+.pseudo{
+    width: 300px;
+    height: 200px;
+    background-color: rgb(228, 122, 122);
+        margin: auto;
+    position: relative;
+    top: 40px;
+    text-align: center;
+    align-items: center;
+    padding-top: 80px;
+}
+.pseudo:hover{
+        width: 600px;
+    height: 300px;
+    background-color: rgb(3, 115, 134);
+    margin: auto;
+    position: relative;
+    top: 40px;
+    text-align: center;
+    align-items: center;
+    padding-top: 80px;
+    color: #ffffff;
+
+}
